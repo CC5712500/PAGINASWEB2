@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="salon " content="salonde eventps">
+<title>Salón Presidente</title>
+
+<style>
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+.hero{
+    height: 100vh;
+    background-image: url();
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    position: relative;
+}
+
+
+
+.hero::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+}
+
+.hero-content{
+    position:relative;
+    max-width:900px;
+}
+
+
+.hero h1{
+    font-size:4rem;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.5rem;
+    margin-bottom:15px;
+}
+
+
+.hero .description{
+    font-size:1.2rem;
+    margin-bottom:40px;
+}
+
+
+.buttons{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+}
+
+
+.btn-primary{
+    background:#d4a73f;
+    color:black;
+    padding:15px 35px;
+    border-radius:40px;
+    border:none;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn-primary:hover{
+    background:#c4952e;
+}
+
+
+.btn-secondary{
+    background:transparent;
+    color:white;
+    padding:15px 35px;
+    border-radius:40px;
+    border:2px solid white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn-secondary:hover{
+    background:white;
+    color:black;
+}
+
+
+.arrow{
+    position:absolute;
+    left:30px;
+    top:50%;
+    transform:translateY(-50%);
+    background:#d4a73f;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:1.5rem;
+    cursor:pointer;
+    z-index:2;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+    <div class="arrow">&#10094;</div>
+
+    <div class="hero-content">
+        <h1>Salón de eventos Presidente </h1>
+        <p>Un lugar en donde momentos inolvidables ocurren</p>
+        <p class="description">
+            Bodas, eventos, fiestas
+        </p>
+
+        <div class="buttons">
+            <button class="btn-primary">Disponibilidad</button>
+            <button class="btn-secondary">Cotizacion</button>
+        </div>
+    </div>
+
+</section>
+
+</body>
+</html>

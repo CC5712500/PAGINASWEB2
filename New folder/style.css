@@ -1,0 +1,58 @@
+
+.caja1 {
+    background-color: rgb(255, 70, 101);
+    width: 600px;
+    height: 20px;
+    border: 10px solid salmon;
+}
+
+.nombre{
+    background-color: aqua;
+    width: 300px;
+    margin: 0px;
+    padding: 5px;
+    border: 5px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.hero{
+    .hero {
+    height: 100vh;
+    background-color: violet;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+    
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.contenido {
+     .contenido {
+    position: relative;
+    text-align: center;
+}
+}
+
+button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background-color: beige;
+    color: black;
+    font-size: 1rem;
+    cursor: pointer;
+}
